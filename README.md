@@ -31,13 +31,28 @@ Meal Explorer is a mobile application for browsing and searching recipes using T
 
 ## Screenshots
 
-Application screenshots are available in the screenshots folder.
+### Categories
+<img src="screenshots/Screenshot_1798311121.png" width="250">
 
-## How to Run
+### Category Search
+<img src="screenshots/Screenshot_1798311501.png" width="250">
 
-flutter pub get
+### Meals
+<img src="screenshots/Screenshot_1798311568.png" width="250">
 
-flutter run
+### Meal Search
+<img src="screenshots/Screenshot_1798311599.png" width="250">
+
+### Recipe Details
+<img src="screenshots/Screenshot_1798311601.png" width="250">
+<img src="screenshots/Screenshot_1798311666.png" width="250">
+
+### Random Recipe
+<img src="screenshots/Screenshot_1798311668.png" width="250">
+
+### YouTube Video
+<img src="screenshots/Screenshot_1798311784.png" width="250">
+
 
 ## Author
 
